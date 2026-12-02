@@ -26,13 +26,13 @@ Pasta na nuvem? Deixe-a sempre baixada, senão o Claude pode não enxergar arqui
 
 **No app Claude (Cowork):**
 1. Configurações → **Plugins** → **Marketplaces** → **Adicionar** → cole:
-   `https://github.com/sbroggioadv/cowork-setup-marketplace`
+   `https://github.com/Ia-Combativa-Market-Place/cowork-setup-marketplace`
 2. Na lista de plugins, instale **cowork-setup**.
 3. Conferir: abra qualquer pasta no Cowork e digite `/cow` — devem aparecer `cowork-setup:cowork-setup`, `cowork-setup:zeus`, etc.
 
 **No Claude Code (terminal), se você usa:**
 ```bash
-claude plugin marketplace add https://github.com/sbroggioadv/cowork-setup-marketplace
+claude plugin marketplace add https://github.com/Ia-Combativa-Market-Place/cowork-setup-marketplace
 claude plugin install cowork-setup@cowork-setup-marketplace
 ```
 
@@ -40,13 +40,13 @@ Os comandos aparecem com o prefixo do plugin (`/cowork-setup:zeus`). Quando não
 
 **No Codex (terminal ou app), se você usa — o plugin é o mesmo:**
 ```bash
-codex plugin marketplace add sbroggioadv/cowork-setup-marketplace
+codex plugin marketplace add Ia-Combativa-Market-Place/cowork-setup-marketplace
 codex plugin add cowork-setup@cowork-setup-marketplace
 ```
 **Só usa o app do Codex (Windows ou macOS)?** O app já traz o `codex` dentro dele. Num chat do app, cole:
-> Instale um plugin para mim rodando no terminal, nesta ordem: `codex plugin marketplace add sbroggioadv/cowork-setup-marketplace` e depois `codex plugin add cowork-setup@cowork-setup-marketplace`. Use o `codex` que vem dentro deste app se ele não estiver no PATH. Peça a minha aprovação se precisar rodar fora do sandbox e, no fim, me diga a versão instalada.
+> Instale um plugin para mim rodando no terminal, nesta ordem: `codex plugin marketplace add Ia-Combativa-Market-Place/cowork-setup-marketplace` e depois `codex plugin add cowork-setup@cowork-setup-marketplace`. Use o `codex` que vem dentro deste app se ele não estiver no PATH. Peça a minha aprovação se precisar rodar fora do sandbox e, no fim, me diga a versão instalada.
 
-No Mac, dá também pelo Terminal com o `codex` do app: `/Applications/Codex.app/Contents/Resources/codex-cli/bin/codex plugin marketplace add sbroggioadv/cowork-setup-marketplace` e depois `…/codex plugin add cowork-setup@cowork-setup-marketplace`. No Windows, use o pedido acima (o caminho do app muda de máquina para máquina).
+No Mac, dá também pelo Terminal com o `codex` do app: `/Applications/Codex.app/Contents/Resources/codex-cli/bin/codex plugin marketplace add Ia-Combativa-Market-Place/cowork-setup-marketplace` e depois `…/codex plugin add cowork-setup@cowork-setup-marketplace`. No Windows, use o pedido acima (o caminho do app muda de máquina para máquina).
 
 Depois de instalar, **feche o app de vez e abra de novo** (Mac: ⌘Q · Windows: feche também pela bandeja do sistema); o plugin aparece em **Plugins → Instalados**. Para atualizar, o mesmo pedido com `codex plugin marketplace upgrade cowork-setup-marketplace`. **Windows:** Python 3 do python.org com "Add python.exe to PATH" (o instalador traz o `py`, que os hooks do plugin usam no Codex).
 
@@ -277,7 +277,7 @@ No fim do setup o plugin imprime um bloco ("Quem sou · Minha bancada · Como tr
 ## 13. Versões
 
 - A versão da organização instalada está em `_sistema/versao`; a do plugin, no app. O painel de abertura avisa quando diferem.
-- Histórico do plugin e melhorias: `github.com/sbroggioadv/cowork-setup-marketplace`.
+- Histórico do plugin e melhorias: `github.com/Ia-Combativa-Market-Place/cowork-setup-marketplace`.
 - O `MANUAL.pdf` é gerado de `manual/manual.html` (`bash manual/gerar_pdf.sh`, Chrome headless, A4).
 
 | Versão | O que mudou |

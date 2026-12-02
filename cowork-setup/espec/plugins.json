@@ -5,7 +5,7 @@
  "plugins": {
   "auditoria-contabil-os": {
    "marketplace": "auditoria-contabil-os-marketplace",
-   "marketplace_url": "https://github.com/sbroggioadv/auditoria-contabil-os-marketplace",
+   "marketplace_url": "https://github.com/Ia-Combativa-Market-Place/auditoria-contabil-os-marketplace",
    "versao_catalogo": "0.1.0",
    "grupo": "auxiliar",
    "areas": [],
@@ -33,7 +33,7 @@
   },
   "agrario-adv-os": {
    "marketplace": "agrario-adv-os-marketplace",
-   "marketplace_url": "https://github.com/sbroggioadv/agrario-adv-os-marketplace",
+   "marketplace_url": "https://github.com/Ia-Combativa-Market-Place/agrario-adv-os-marketplace",
    "versao_catalogo": "0.1.0",
    "grupo": "area",
    "areas": [
@@ -56,7 +56,7 @@
   },
   "bancario-adv-os": {
    "marketplace": "bancario-adv-os-marketplace",
-   "marketplace_url": "https://github.com/sbroggioadv/bancario-adv-os-marketplace",
+   "marketplace_url": "https://github.com/Ia-Combativa-Market-Place/bancario-adv-os-marketplace",
    "versao_catalogo": "0.1.0",
    "grupo": "area",
    "areas": [
@@ -79,7 +79,7 @@
   },
   "civel-adv-os": {
    "marketplace": "civel-adv-os-marketplace",
-   "marketplace_url": "https://github.com/sbroggioadv/civel-adv-os-marketplace",
+   "marketplace_url": "https://github.com/Ia-Combativa-Market-Place/civel-adv-os-marketplace",
    "versao_catalogo": "1.0.0",
    "grupo": "area",
    "areas": [
@@ -102,7 +102,7 @@
   },
   "consumidor-adv-os": {
    "marketplace": "consumidor-adv-os-marketplace",
-   "marketplace_url": "https://github.com/sbroggioadv/consumidor-adv-os-marketplace",
+   "marketplace_url": "https://github.com/Ia-Combativa-Market-Place/consumidor-adv-os-marketplace",
    "versao_catalogo": "0.1.0",
    "grupo": "area",
    "areas": [
@@ -125,7 +125,7 @@
   },
   "criminal-adv-os": {
    "marketplace": "criminal-adv-os-marketplace",
-   "marketplace_url": "https://github.com/sbroggioadv/criminal-adv-os-marketplace",
+   "marketplace_url": "https://github.com/Ia-Combativa-Market-Place/criminal-adv-os-marketplace",
    "versao_catalogo": "1.0.0",
    "grupo": "area",
    "areas": [
@@ -148,7 +148,7 @@
   },
   "direito-familia-adv-os": {
    "marketplace": "direito-familia-adv-os-marketplace",
-   "marketplace_url": "https://github.com/sbroggioadv/direito-familia-adv-os-marketplace",
+   "marketplace_url": "https://github.com/Ia-Combativa-Market-Place/direito-familia-adv-os-marketplace",
    "versao_catalogo": "0.1.0-alpha.1",
    "grupo": "area",
    "areas": [
@@ -178,7 +178,7 @@
   },
   "direito-imobiliario-adv-os": {
    "marketplace": "direito-imobiliario-adv-os-marketplace",
-   "marketplace_url": "https://github.com/sbroggioadv/direito-imobiliario-adv-os-marketplace",
+   "marketplace_url": "https://github.com/Ia-Combativa-Market-Place/direito-imobiliario-adv-os-marketplace",
    "versao_catalogo": "0.1.0",
    "grupo": "area",
    "areas": [
@@ -201,7 +201,7 @@
   },
   "direito-medico-adv-os": {
    "marketplace": "direito-medico-adv-os-marketplace",
-   "marketplace_url": "https://github.com/sbroggioadv/direito-medico-adv-os-marketplace",
+   "marketplace_url": "https://github.com/Ia-Combativa-Market-Place/direito-medico-adv-os-marketplace",
    "versao_catalogo": "0.1.1",
    "grupo": "area",
    "areas": [
@@ -231,7 +231,7 @@
   },
   "eleitoral-adv-os": {
    "marketplace": "eleitoral-adv-os-marketplace",
-   "marketplace_url": "https://github.com/sbroggioadv/eleitoral-adv-os-marketplace",
+   "marketplace_url": "https://github.com/Ia-Combativa-Market-Place/eleitoral-adv-os-marketplace",
    "versao_catalogo": "0.1.0",
    "grupo": "area",
    "areas": [
@@ -254,7 +254,7 @@
   },
   "etica-adv-os": {
    "marketplace": "etica-adv-os-marketplace",
-   "marketplace_url": "https://github.com/sbroggioadv/etica-adv-os-marketplace",
+   "marketplace_url": "https://github.com/Ia-Combativa-Market-Place/etica-adv-os-marketplace",
    "versao_catalogo": "0.1.0",
    "grupo": "area",
    "areas": [
@@ -277,7 +277,7 @@
   },
   "franchising-adv-os": {
    "marketplace": "franchising-adv-os-marketplace",
-   "marketplace_url": "https://github.com/sbroggioadv/franchising-adv-os-marketplace",
+   "marketplace_url": "https://github.com/Ia-Combativa-Market-Place/franchising-adv-os-marketplace",
    "versao_catalogo": "0.1.0",
    "grupo": "area",
    "areas": [
@@ -300,7 +300,7 @@
   },
   "holding-architect": {
    "marketplace": "holding-architect-marketplace",
-   "marketplace_url": "https://github.com/sbroggioadv/holding-architect-marketplace",
+   "marketplace_url": "https://github.com/Ia-Combativa-Market-Place/holding-architect-marketplace",
    "versao_catalogo": "0.1.0",
    "grupo": "area",
    "areas": [
@@ -322,7 +322,7 @@
   },
   "ia-combativa-adv-os": {
    "marketplace": "ia-combativa-adv-os-marketplace",
-   "marketplace_url": "https://github.com/sbroggioadv/ia-combativa-adv-os-marketplace",
+   "marketplace_url": "https://github.com/Ia-Combativa-Market-Place/ia-combativa-adv-os-marketplace",
    "versao_catalogo": "0.1.0",
    "grupo": "area",
    "areas": [
@@ -347,7 +347,7 @@
   },
   "imigracao-espanha-os": {
    "marketplace": "imigracao-espanha-os-marketplace",
-   "marketplace_url": "https://github.com/sbroggioadv/imigracao-espanha-os-marketplace",
+   "marketplace_url": "https://github.com/Ia-Combativa-Market-Place/imigracao-espanha-os-marketplace",
    "versao_catalogo": "0.1.0",
    "grupo": "area",
    "areas": [
@@ -371,7 +371,7 @@
   },
   "imigracao-eua-os": {
    "marketplace": "imigracao-eua-os-marketplace",
-   "marketplace_url": "https://github.com/sbroggioadv/imigracao-eua-os-marketplace",
+   "marketplace_url": "https://github.com/Ia-Combativa-Market-Place/imigracao-eua-os-marketplace",
    "versao_catalogo": "0.1.2",
    "grupo": "area",
    "areas": [
@@ -395,7 +395,7 @@
   },
   "imigracao-paraguai-os": {
    "marketplace": "imigracao-paraguai-os-marketplace",
-   "marketplace_url": "https://github.com/sbroggioadv/imigracao-paraguai-os-marketplace",
+   "marketplace_url": "https://github.com/Ia-Combativa-Market-Place/imigracao-paraguai-os-marketplace",
    "versao_catalogo": "0.1.0",
    "grupo": "area",
    "areas": [
@@ -419,7 +419,7 @@
   },
   "imigracao-portugal-os": {
    "marketplace": "imigracao-portugal-os-marketplace",
-   "marketplace_url": "https://github.com/sbroggioadv/imigracao-portugal-os-marketplace",
+   "marketplace_url": "https://github.com/Ia-Combativa-Market-Place/imigracao-portugal-os-marketplace",
    "versao_catalogo": "0.1.1",
    "grupo": "area",
    "areas": [
@@ -443,7 +443,7 @@
   },
   "imigracao-uruguai-os": {
    "marketplace": "imigracao-uruguai-os-marketplace",
-   "marketplace_url": "https://github.com/sbroggioadv/imigracao-uruguai-os-marketplace",
+   "marketplace_url": "https://github.com/Ia-Combativa-Market-Place/imigracao-uruguai-os-marketplace",
    "versao_catalogo": "0.1.0",
    "grupo": "area",
    "areas": [
@@ -467,7 +467,7 @@
   },
   "leiloes-os": {
    "marketplace": "leiloes-os-marketplace",
-   "marketplace_url": "https://github.com/sbroggioadv/leiloes-os-marketplace",
+   "marketplace_url": "https://github.com/Ia-Combativa-Market-Place/leiloes-os-marketplace",
    "versao_catalogo": "0.1.0",
    "grupo": "area",
    "areas": [
@@ -490,7 +490,7 @@
   },
   "licitacoes-adv-os": {
    "marketplace": "licitacoes-adv-os-marketplace",
-   "marketplace_url": "https://github.com/sbroggioadv/licitacoes-adv-os-marketplace",
+   "marketplace_url": "https://github.com/Ia-Combativa-Market-Place/licitacoes-adv-os-marketplace",
    "versao_catalogo": "0.1.0",
    "grupo": "area",
    "areas": [
@@ -520,7 +520,7 @@
   },
   "marca-inpi-adv-os": {
    "marketplace": "marca-inpi-adv-os-marketplace",
-   "marketplace_url": "https://github.com/sbroggioadv/marca-inpi-adv-os-marketplace",
+   "marketplace_url": "https://github.com/Ia-Combativa-Market-Place/marca-inpi-adv-os-marketplace",
    "versao_catalogo": "0.1.0",
    "grupo": "area",
    "areas": [
@@ -542,7 +542,7 @@
   },
   "previdenciario-adv-os": {
    "marketplace": "previdenciario-adv-os-marketplace",
-   "marketplace_url": "https://github.com/sbroggioadv/previdenciario-adv-os-marketplace",
+   "marketplace_url": "https://github.com/Ia-Combativa-Market-Place/previdenciario-adv-os-marketplace",
    "versao_catalogo": "0.1.0",
    "grupo": "area",
    "areas": [
@@ -571,7 +571,7 @@
   },
   "procurador-estadual-os": {
    "marketplace": "procurador-estadual-os-marketplace",
-   "marketplace_url": "https://github.com/sbroggioadv/procurador-estadual-os-marketplace",
+   "marketplace_url": "https://github.com/Ia-Combativa-Market-Place/procurador-estadual-os-marketplace",
    "versao_catalogo": "0.1.0",
    "grupo": "area",
    "areas": [
@@ -594,7 +594,7 @@
   },
   "procurador-federal-os": {
    "marketplace": "procurador-federal-os-marketplace",
-   "marketplace_url": "https://github.com/sbroggioadv/procurador-federal-os-marketplace",
+   "marketplace_url": "https://github.com/Ia-Combativa-Market-Place/procurador-federal-os-marketplace",
    "versao_catalogo": "0.1.0",
    "grupo": "area",
    "areas": [
@@ -617,7 +617,7 @@
   },
   "procurador-municipal-os": {
    "marketplace": "procurador-municipal-os-marketplace",
-   "marketplace_url": "https://github.com/sbroggioadv/procurador-municipal-os-marketplace",
+   "marketplace_url": "https://github.com/Ia-Combativa-Market-Place/procurador-municipal-os-marketplace",
    "versao_catalogo": "0.1.0",
    "grupo": "area",
    "areas": [
@@ -640,7 +640,7 @@
   },
   "trabalhista-adv-os": {
    "marketplace": "trabalhista-adv-os-marketplace",
-   "marketplace_url": "https://github.com/sbroggioadv/trabalhista-adv-os-marketplace",
+   "marketplace_url": "https://github.com/Ia-Combativa-Market-Place/trabalhista-adv-os-marketplace",
    "versao_catalogo": "0.1.1",
    "grupo": "area",
    "areas": [
@@ -672,7 +672,7 @@
   },
   "transito-adv-os": {
    "marketplace": "transito-adv-os-marketplace",
-   "marketplace_url": "https://github.com/sbroggioadv/transito-adv-os-marketplace",
+   "marketplace_url": "https://github.com/Ia-Combativa-Market-Place/transito-adv-os-marketplace",
    "versao_catalogo": "0.1.0",
    "grupo": "area",
    "areas": [
@@ -695,7 +695,7 @@
   },
   "tributario-societario-adv-os": {
    "marketplace": "tributario-societario-adv-os-marketplace",
-   "marketplace_url": "https://github.com/sbroggioadv/tributario-societario-adv-os-marketplace",
+   "marketplace_url": "https://github.com/Ia-Combativa-Market-Place/tributario-societario-adv-os-marketplace",
    "versao_catalogo": "0.1.0",
    "grupo": "area",
    "areas": [
@@ -726,7 +726,7 @@
   },
   "execucao-adv-os": {
    "marketplace": "execucao-adv-os-marketplace",
-   "marketplace_url": "https://github.com/sbroggioadv/execucao-adv-os-marketplace",
+   "marketplace_url": "https://github.com/Ia-Combativa-Market-Place/execucao-adv-os-marketplace",
    "versao_catalogo": "0.1.0",
    "grupo": "fase",
    "areas": [],
@@ -747,7 +747,7 @@
   },
   "resp-re-os": {
    "marketplace": "resp-re-os-marketplace",
-   "marketplace_url": "https://github.com/sbroggioadv/resp-re-os-marketplace",
+   "marketplace_url": "https://github.com/Ia-Combativa-Market-Place/resp-re-os-marketplace",
    "versao_catalogo": "0.1.0",
    "grupo": "fase",
    "areas": [],
@@ -768,7 +768,7 @@
   },
   "opositor-os": {
    "marketplace": "opositor-os-marketplace",
-   "marketplace_url": "https://github.com/sbroggioadv/opositor-os-marketplace",
+   "marketplace_url": "https://github.com/Ia-Combativa-Market-Place/opositor-os-marketplace",
    "versao_catalogo": "0.1.0",
    "grupo": "fora_do_perfil",
    "areas": [],
@@ -789,7 +789,7 @@
   },
   "tabelionato-os": {
    "marketplace": "tabelionato-os-marketplace",
-   "marketplace_url": "https://github.com/sbroggioadv/tabelionato-os-marketplace",
+   "marketplace_url": "https://github.com/Ia-Combativa-Market-Place/tabelionato-os-marketplace",
    "versao_catalogo": "0.1.0",
    "grupo": "fora_do_perfil",
    "areas": [
@@ -812,7 +812,7 @@
   },
   "cfo-combativo-os": {
    "marketplace": "cfo-combativo-os-marketplace",
-   "marketplace_url": "https://github.com/sbroggioadv/cfo-combativo-os-marketplace",
+   "marketplace_url": "https://github.com/Ia-Combativa-Market-Place/cfo-combativo-os-marketplace",
    "versao_catalogo": "0.1.0",
    "grupo": "interno",
    "areas": [],
@@ -838,7 +838,7 @@
   },
   "marketing-adv-os": {
    "marketplace": "marketing-adv-os-marketplace",
-   "marketplace_url": "https://github.com/sbroggioadv/marketing-adv-os-marketplace",
+   "marketplace_url": "https://github.com/Ia-Combativa-Market-Place/marketing-adv-os-marketplace",
    "versao_catalogo": "0.1.0-alpha.3",
    "grupo": "interno",
    "areas": [],
@@ -866,7 +866,7 @@
   },
   "triagem-pro": {
    "marketplace": "triagem-pro-marketplace",
-   "marketplace_url": "https://github.com/sbroggioadv/triagem-pro-marketplace",
+   "marketplace_url": "https://github.com/Ia-Combativa-Market-Place/triagem-pro-marketplace",
    "versao_catalogo": "0.2.5",
    "grupo": "interno",
    "areas": [],
@@ -887,7 +887,7 @@
   },
   "blindagem-peticao-os": {
    "marketplace": "blindagem-peticao-os-marketplace",
-   "marketplace_url": "https://github.com/sbroggioadv/blindagem-peticao-os-marketplace",
+   "marketplace_url": "https://github.com/Ia-Combativa-Market-Place/blindagem-peticao-os-marketplace",
    "versao_catalogo": "0.1.0",
    "grupo": "auxiliar",
    "areas": [],
@@ -908,7 +908,7 @@
   },
   "calculosjudiciais-adv-os": {
    "marketplace": "calculosjudiciais-adv-os-marketplace",
-   "marketplace_url": "https://github.com/sbroggioadv/calculosjudiciais-adv-os-marketplace",
+   "marketplace_url": "https://github.com/Ia-Combativa-Market-Place/calculosjudiciais-adv-os-marketplace",
    "versao_catalogo": "0.1.0",
    "grupo": "auxiliar",
    "areas": [],
@@ -929,7 +929,7 @@
   },
   "jurimetria-os": {
    "marketplace": "jurimetria-os-marketplace",
-   "marketplace_url": "https://github.com/sbroggioadv/jurimetria-os-marketplace",
+   "marketplace_url": "https://github.com/Ia-Combativa-Market-Place/jurimetria-os-marketplace",
    "versao_catalogo": "0.1.0",
    "grupo": "auxiliar",
    "areas": [],
@@ -950,7 +950,7 @@
   },
   "juris-adv-os": {
    "marketplace": "juris-adv-os-marketplace",
-   "marketplace_url": "https://github.com/sbroggioadv/juris-adv-os-marketplace",
+   "marketplace_url": "https://github.com/Ia-Combativa-Market-Place/juris-adv-os-marketplace",
    "versao_catalogo": "0.1.0",
    "grupo": "auxiliar",
    "areas": [],
@@ -972,7 +972,7 @@
   },
   "legalized-jur": {
    "marketplace": "legalized-jur-marketplace",
-   "marketplace_url": "https://github.com/sbroggioadv/legalized-jur-marketplace",
+   "marketplace_url": "https://github.com/Ia-Combativa-Market-Place/legalized-jur-marketplace",
    "versao_catalogo": "0.1.0",
    "grupo": "auxiliar",
    "areas": [],
@@ -994,7 +994,7 @@
   },
   "prisma-julgador-os": {
    "marketplace": "prisma-julgador-os-marketplace",
-   "marketplace_url": "https://github.com/sbroggioadv/prisma-julgador-os-marketplace",
+   "marketplace_url": "https://github.com/Ia-Combativa-Market-Place/prisma-julgador-os-marketplace",
    "versao_catalogo": "0.1.0",
    "grupo": "auxiliar",
    "areas": [],

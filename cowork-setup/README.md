@@ -11,17 +11,17 @@ O plugin traz **só a mecânica**. Identidade, voz, regras, modelos e clientes s
 ## Instalar (uma vez)
 **Claude** — no app: **Configurações → Plugins → Marketplaces → adicionar** o endereço deste repositório e instale **cowork-setup**. No terminal:
 ```
-/plugin install cowork-setup --marketplace sbroggioadv/cowork-setup-marketplace
+/plugin install cowork-setup --marketplace Ia-Combativa-Market-Place/cowork-setup-marketplace
 ```
 **Codex — terminal** (Windows ou macOS):
 ```
-codex plugin marketplace add sbroggioadv/cowork-setup-marketplace
+codex plugin marketplace add Ia-Combativa-Market-Place/cowork-setup-marketplace
 codex plugin add cowork-setup@cowork-setup-marketplace
 ```
 **Codex — só o app** (Windows ou macOS; o app já traz o `codex` dentro dele). Num chat do app, cole:
-> Instale um plugin para mim rodando no terminal, nesta ordem: `codex plugin marketplace add sbroggioadv/cowork-setup-marketplace` e depois `codex plugin add cowork-setup@cowork-setup-marketplace`. Use o `codex` que vem dentro deste app se ele não estiver no PATH. Peça a minha aprovação se precisar rodar fora do sandbox e, no fim, me diga a versão instalada.
+> Instale um plugin para mim rodando no terminal, nesta ordem: `codex plugin marketplace add Ia-Combativa-Market-Place/cowork-setup-marketplace` e depois `codex plugin add cowork-setup@cowork-setup-marketplace`. Use o `codex` que vem dentro deste app se ele não estiver no PATH. Peça a minha aprovação se precisar rodar fora do sandbox e, no fim, me diga a versão instalada.
 
-No Mac também dá pelo Terminal, com o `codex` do app: `/Applications/Codex.app/Contents/Resources/codex-cli/bin/codex plugin marketplace add sbroggioadv/cowork-setup-marketplace` e depois o mesmo caminho com `plugin add cowork-setup@cowork-setup-marketplace`. No Windows, o caminho do app muda de máquina para máquina — use o pedido acima.
+No Mac também dá pelo Terminal, com o `codex` do app: `/Applications/Codex.app/Contents/Resources/codex-cli/bin/codex plugin marketplace add Ia-Combativa-Market-Place/cowork-setup-marketplace` e depois o mesmo caminho com `plugin add cowork-setup@cowork-setup-marketplace`. No Windows, o caminho do app muda de máquina para máquina — use o pedido acima.
 
 Depois de instalar: **feche o app de vez e abra de novo** (no Mac, ⌘Q; no Windows, feche também pela bandeja do sistema). O plugin aparece em **Plugins → Instalados**. Para atualizar: o mesmo pedido, com `codex plugin marketplace upgrade cowork-setup-marketplace`.
 Os plugins jurídicos que você já usa continuam iguais (e as pastas deles continuam na raiz, onde eles as procuram). Plugin jurídico funciona no programa em que está instalado.
